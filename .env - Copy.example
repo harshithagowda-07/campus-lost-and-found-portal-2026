@@ -1,0 +1,7 @@
+# Campus Lost & Found Portal - Environment Configuration
+# Copy this file to .env and fill in your Supabase credentials:
+# (Never commit real keys or service-role keys to public repositories)
+
+VITE_SUPABASE_URL=https://your-project-id.supabase.co
+VITE_SUPABASE_ANON_KEY=your-anon-publishable-key-here
+VITE_CAMPUS_NAME=Central University
